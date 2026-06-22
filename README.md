@@ -8,8 +8,8 @@ A backend that lets someone browse ~200,000 products (newest first), filter by c
 
 | Service | URL |
 |---------|-----|
-| API | `https://<your-render-service>.onrender.com` |
-| Frontend | `https://<your-frontend>.onrender.com` |
+| API | https://backnd-1-3zq3.onrender.com |
+| Frontend | https://backnd-6gag.onrender.com |
 
 ---
 
